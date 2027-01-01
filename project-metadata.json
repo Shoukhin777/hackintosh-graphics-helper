@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "name": "hackintosh-graphics-helper",
+  "title": "Hackintosh Graphics Helper",
+  "summary": "Intel graphics in a Hackintosh: pick the right ig-platform-id, turn the bytes the right way round, and check the graphics entries of an OpenCore config.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py suggest comet-lake desktop",
+    "inputs": "A processor generation, an ID, or a config.plist",
+    "outputs": "The bytes for the config, a ready DeviceProperties block, or a list of mistakes",
+    "limitations": "For Intel graphics from Sandy Bridge to Ice Lake. Later Intel graphics have no macOS driver. It suggests where to start; some laptops need further patches for their outputs."
+  },
+  "source_files": [
+    "graphics.py",
+    "layouts.py",
+    "tool.py",
+    "example.plist"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "macos",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "intel-graphics",
+    "framebuffer",
+    "whatevergreen",
+    "plist",
+    "config-plist"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  }
+}

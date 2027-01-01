@@ -1,0 +1,13 @@
+# Hackintosh Graphics Helper
+
+> Intel graphics in a Hackintosh: pick the right ig-platform-id, turn the bytes the right way round, and check the graphics entries of an OpenCore config.
+
+- README.md
+- graphics.py
+- layouts.py
+- tool.py
+- example.plist
+- test_tool.py
+
+Limits: For Intel graphics from Sandy Bridge to Ice Lake. Later Intel graphics have no macOS driver. It suggests where to start; some laptops need further patches for their outputs.
+It reads the files you name and writes only the outputs you ask for. It uses no network.
